@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Acote Group — Clone</title>
+        <link rel="icon" type="image/png" href="assets/img/febicon.png">
+        <!-- Bootstrap Icons -->
+        <link rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+        <!-- Bootstrap CSS -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet">
+        <!-- Owl Carousel CSS -->
+        <link rel="stylesheet"
+            href="assets/OwlCarousel2-2.3.4/dist/assets/owl.carousel.min.css">
+        <link rel="stylesheet"
+            href="assets/OwlCarousel2-2.3.4/dist/assets/owl.theme.default.min.css">
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap"
+            rel="stylesheet">
+        <!-- Custom CSS -->
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+
+        <!-- Top green strip -->
+        <div class="top-green py-2">
+            <div
+                class="container d-flex justify-content-between align-items-center">
+                <div class="d-flex gap-3 align-items-center">
+                    <small><i class="bi bi-geo-alt-fill"></i> 6th floor, DTX
+                        Business
+                        Center, Pragati Sarani Road, Dhaka 1229</small>
+                </div>
+                <div class="d-none d-md-flex gap-4 align-items-center">
+                    <small>+8801758388865</small>
+                    <small>info@acotegroup.com</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg navbar-light sticky-top shadow-sm">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2"
+                    href="#">
+                    <img
+                        src="assets/img/acote-logo.png"
+                        alt="logo" class="logo">
+                </a>
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#mainNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse " id="mainNav">
+                    <ul
+                        class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-4">
+                        <li class="nav-item"><a class="nav-link"
+                                href="#">Home</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#services"
+                                id="navbarDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Services
+                            </a>
+                            <ul class="dropdown-menu"
+                                aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item"
+                                        href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another
+                                        action</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="#">Something
+                                        else here</a></li>
+                            </ul>
+                            <li class="nav-item"><a class="nav-link"
+                                    href="#products">Products</a></li>
+                            <li class="nav-item"><a class="nav-link"
+                                    href="#portfolio">Portfolio</a></li>
+                            <li class="nav-item"><a class="nav-link"
+                                    href="#about">About</a></li>
+                            <li class="nav-item"><a class="nav-link"
+                                    href="#contact">Contact</a></li>
+                            <li class="nav-item"><a class="nav-link"
+                                    href="#career">Career</a></li>
+                            <li class="nav-item"><a class="nav-link"
+                                    href="#events">Events</a></li>
+                        </ul>
+                        <a href="#contact" class="btn btn-custom ms-3">Book an
+                            appointment</a>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- carousel start -->
+            <section class="carousel-section">
+                <div class="owl-carousel owl-theme">
+                    <div class="item bg1 col-md-8 col-lg-12">
+                        <div class="content ">
+                            <p><span>Intelligent Systems for Tomorrow</span></p>
+                            <h1>AI & Machine Learning</h1>
+                            <p>Harness the power of artificial intelligence to
+                                automate processes, gain insights, and create
+                                intelligent applications.</p>
+
+                            <a href class="btn btn-custom">
+                                Discover AI Solutions
+                            </a>
+                        </div>
+                    </div>
+                    <div class="item bg2">
+                        <div class="content">
+                            <p><span>Transforming Ideas into Reality</span></p>
+                            <h1>Custom Software Development</h1>
+                            <p>Tailored software solutions designed to meet your
+                                unique business needs and drive growth.</p>
+
+                            <a href class="btn btn-custom">
+                                Explore Solutions
+                            </a>
+                        </div>
+                    </div>
+                    <div class="item bg3">
+                        <div class="content">
+                            <p><span>Empowering Mobility</span></p>
+                            <h1>Mobile App Development</h1>
+                            <p>Create engaging mobile experiences that connect
+                                with your audience on the go.</p>
+
+                            <a href class="btn btn-custom">
+                                View Mobile Portfolio
+                            </a>
+                        </div>
+                    </div>
+                    <div class="item bg4">
+                        <div class="content">
+                            <p><span>Building the Future of the Web</span></p>
+                            <h1>Web Application Development</h1>
+                            <p>Innovative web solutions that enhance user
+                                experience and drive business success.</p>
+
+                            <a href class="btn btn-custom">
+                                See Our Web Projects
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- carousel end -->
+
+            <!-- Services start-->
+            <section id="services" class="our-services">
+                <div class="container">
+                    <div class="services-header">
+                        <h6 class="top">Our Services</h6>
+                        <h2 class="top-title">Global software, AI innovation &
+                            IT
+                            Consulting</h2>
+                        <p>Our dedicated and highly professional team
+                            strives to
+                            provide our global clients with full-stack
+                            solutions
+                            by multiple platforms, languages in a timely
+                            manner.</p>
+                    </div>
+
+                    <div class="services-body">
+                        <ul class="services-nav">
+                            <li class="active" data-key="ai-ml">
+                                <span class="num">01.</span>
+                                <span class="label">AI &amp; ML</span>
+                            </li>
+                            <li data-key="custom-software">
+                                <span class="num">02.</span>
+                                <span class="label">Custom Software</span>
+                            </li>
+                            <li data-key="mobile-app">
+                                <span class="num">03.</span>
+                                <span class="label">Mobile App</span>
+                            </li>
+                            <li data-key="web-app">
+                                <span class="num">04.</span>
+                                <span class="label">Web App</span>
+                            </li>
+                            <li data-key="design">
+                                <span class="num">05.</span>
+                                <span class="label">Design</span>
+                            </li>
+                            <li data-key="cloud-migration">
+                                <span class="num">06.</span>
+                                <span class="label">Cloud Migration</span>
+                            </li>
+                            <li data-key="crm">
+                                <span class="num">07.</span>
+                                <span class="label">CRM Services</span>
+                            </li>
+                            <li data-key="qa-testing">
+                                <span class="num">08.</span>
+                                <span class="label">QA &amp; Testing</span>
+                            </li>
+                            <li data-key="game-dev">
+                                <span class="num">09.</span>
+                                <span class="label">Game Development</span>
+                            </li>
+                            <li data-key="iot">
+                                <span class="num">10.</span>
+                                <span class="label">IoT Development</span>
+                            </li>
+                            <li data-key="smart-factory">
+                                <span class="num">11.</span>
+                                <span class="label">Smart Factory</span>
+                            </li>
+                        </ul>
+
+                        <div class="services-detail">
+                            <div class="detail-image">
+                                <img src="assets/img/services-1.jpg"
+                                    alt="AI & ML illustration"
+                                    loading="lazy">
+                            </div>
+                            <div class="detail-text">
+                                <h3>AI &amp; ML</h3>
+                                <p>We provide Empowering machines to see,
+                                    understand, and analyze the world.
+                                    Driving
+                                    smarter decisions through advanced
+                                    predictive algorithms.</p>
+                                <a href="#learn-more"
+                                    class="btn-learn-more btn-custom ">Learn
+                                    More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- services end -->
+
+            <!-- Map strat -->
+            <section class="map-section">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-lg-6">
+                            <h6 class="top">Our Journey</h6>
+                            <h2 class="top-title ">Our Global Presence</h2>
+
+                            <ul class="list-unordered mb-4 mt-3">
+                                <li class="mb-2"><strong>USA</strong>
+                                    (2025)</li>
+                                <li class="mb-2"><strong>Bangladesh</strong>
+                                    -
+                                    Head
+                                    Office</li>
+                                <li class="mb-2"><strong>South
+                                        Korea</strong></li>
+                                <li
+                                    class="mb-2"><strong>Singapore</strong>
+                                    (2024)</li>
+                                <li class="mb-2"><strong>Japan</strong>
+                                    (2025)</li>
+                            </ul>
+                        </div>
+                        <div class="col-lg-6 text-center">
+                            <img
+                                src="assets/img/world-map.png"
+                                class="img-fluid rounded"
+                                alt="world map">
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Map end -->
+
+            <!-- Projects start-->
+            <section id="projects" class="projects">
+                <div class="container">
+                    <div class="row align-items-center mb-4">
+                        <div class="col-lg-6 text-start">
+                            <h6 class="mb-1 top">Our Projects</h6>
+                            <h2 class="mb-0 top-title">Recent Projects</h2>
+                        </div>
+                        <div class="col-lg-6 text-end">
+                            <a href="#" class="btn btn-custom2">View all</a>
+                        </div>
+                    </div>
+                    <div class="row g-4 ">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card">
+                                <a href="#">
+                                    <img
+                                        src="assets/img/acot-portfolio-3.png"
+                                        class="card-img-top" alt="project2">
+                                </a>
+                                <div class="card-body">
+                                    <ul>
+                                        <li class=" list-unordered">
+                                            Development</li>
+                                    </ul>
+                                    <p class="card-title">Empower your finance
+                                        with alpine banking Dashboard
+                                        Development</p>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card">
+                                <a href="#">
+                                    <img
+                                        src="assets/img/project-01.webp"
+                                        class="card-img-top" alt="project2">
+                                </a>
+                                <div class="card-body">
+                                    <ul>
+                                        <li class=" list-unordered">
+                                            UX/UI Design</li>
+                                    </ul>
+                                    <p class="card-title">Heavenly Fashion
+                                        Ecommerce Market place Web
+                                        Developmentsite Development</p>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card">
+                                <a href="#">
+                                    <img
+                                        src="assets/img/acot-portfolio-3.png"
+                                        class="card-img-top" alt="project2">
+                                </a>
+                                <div class="card-body">
+                                    <ul>
+                                        <li class=" list-unordered">
+                                            Development</li>
+                                    </ul>
+                                    <p class="card-title">Sugar CRM is a robust
+                                        solution & Customer Journey CRM
+                                        Dashboard Development</p>
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+            <!-- Projects end-->
+
+            <!-- Clients start-->
+            <section class="py-5 clients" id="clients">
+                <div class="container">
+                    <div class="text-center mb-5">
+                        <h6 class="top">Partner's</h6>
+                        <h2 class="top-title">Our Clients</h2>
+                        <p class="text-muted">Proudly partnered with 250+
+                            clients from diverse industries including Banking &
+                            Finance, Automotive, Retail, Health Care, Education,
+                            Media & Entertainment.</p>
+                    </div>
+
+                    <div class="scroll-wrapper">
+                        <div class="scroll-track1 d-flex align-items-center">
+                            <div class="client-logo1"><img
+                                    src="assets/img/crowd-logo.png"
+                                    alt="Client 1"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/deepsales-logo.png"
+                                    alt="Client 2"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/dgbangla-logo.png"
+                                    alt="Client 3"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/febicon.png"
+                                    alt="Client 4"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/korean-logo.png"
+                                    alt="Client 5"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/crowd-logo.png"
+                                    alt="Client 1"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/deepsales-logo.png"
+                                    alt="Client 2"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/dgbangla-logo.png"
+                                    alt="Client 3"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/febicon.png"
+                                    alt="Client 4"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/korean-logo.png"
+                                    alt="Client 5"></div>
+                        </div>
+                    </div>
+                    <div class="scroll-wrapper">
+                        <div class="scroll-track2 d-flex align-items-center">
+                            <div class="client-logo2"><img
+                                    src="assets/img/crowd-logo.png"
+                                    alt="Client 1"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/deepsales-logo.png"
+                                    alt="Client 2"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/dgbangla-logo.png"
+                                    alt="Client 3"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/febicon.png"
+                                    alt="Client 4"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/korean-logo.png"
+                                    alt="Client 5"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/crowd-logo.png"
+                                    alt="Client 1"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/deepsales-logo.png"
+                                    alt="Client 2"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/dgbangla-logo.png"
+                                    alt="Client 3"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/febicon.png"
+                                    alt="Client 4"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/korean-logo.png"
+                                    alt="Client 5"></div>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Clients end -->
+
+            <!-- Partners start-->
+            <section class="py-5 partners" id="partners">
+                <div class="container">
+                    <div class="text-center mb-5">
+                        <h6 class="top">Innovation</h6>
+                        <h2 class="top-title">Our Technological Partners</h2>
+                        <p class="text-muted">Leveraging cutting-edge
+                            technologies from industry leaders to deliver
+                            innovative solutions for our clients.</p>
+                    </div>
+
+                    <div class="scroll-wrapper">
+                        <div class="scroll-track3 d-flex align-items-center">
+                            <div class="client-logo1"><img
+                                    src="assets/img/crowd-logo.png"
+                                    alt="Client 1"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/deepsales-logo.png"
+                                    alt="Client 2"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/dgbangla-logo.png"
+                                    alt="Client 3"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/febicon.png"
+                                    alt="Client 4"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/korean-logo.png"
+                                    alt="Client 5"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/crowd-logo.png"
+                                    alt="Client 1"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/deepsales-logo.png"
+                                    alt="Client 2"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/dgbangla-logo.png"
+                                    alt="Client 3"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/febicon.png"
+                                    alt="Client 4"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/korean-logo.png"
+                                    alt="Client 5"></div>
+
+                        </div>
+                    </div>
+                    <div class="scroll-wrapper">
+                        <div class="scroll-track4 d-flex align-items-center">
+                            <div class="client-logo2"><img
+                                    src="assets/img/crowd-logo.png"
+                                    alt="Client 1"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/deepsales-logo.png"
+                                    alt="Client 2"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/dgbangla-logo.png"
+                                    alt="Client 3"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/febicon.png"
+                                    alt="Client 4"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/korean-logo.png"
+                                    alt="Client 5"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/crowd-logo.png"
+                                    alt="Client 1"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/deepsales-logo.png"
+                                    alt="Client 2"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/dgbangla-logo.png"
+                                    alt="Client 3"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/febicon.png"
+                                    alt="Client 4"></div>
+                            <div class="client-logo"><img
+                                    src="assets/img/korean-logo.png"
+                                    alt="Client 5"></div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="container mt-5" id="featured-partners">
+                    <div class="text-center mb-5">
+                        <h6 class="top">Featured Partners</h6>
+                    </div>
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-6 col-md-3 col-lg-2">
+                            <img src="assets/img/samsung-logo.png"
+                                class="img-fluid d-block mx-auto"
+                                alt="Partner 1">
+                        </div>
+                        <div class="col-6 col-md-3 col-lg-2">
+                            <img src="assets/img/kakao-logo.png"
+                                class="img-fluid d-block mx-auto"
+                                alt="Partner 2">
+                        </div>
+                        <div class="col-6 col-md-3 col-lg-2">
+                            <img src="assets/img/crowd-logo.png"
+                                class="img-fluid d-block mx-auto"
+                                alt="Partner 3">
+                        </div>
+                        <div class="col-6 col-md-3 col-lg-2">
+                            <img src="assets/img/tinto-logo.png"
+                                class="img-fluid d-block mx-auto"
+                                alt="Partner 4">
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Partners end -->
+
+            <!-- Testimonials start-->
+            <section class="py-5 bg-light" id="testimonials">
+                <div class="container">
+                    <div class="text-center mb-5">
+                        <h6 class="top">Testimony</h6>
+                        <h2 class="top-title">Trusted by 100+ Customers</h2>
+                    </div>
+                    <div class="row justify-content-center">
+                        <div class="col-md-10 col-lg-10">
+                            <div class="row g-4 align-items-center">
+                                <div class="col-md-4 text-center profile">
+                                    <img src="assets/img/testimony-2.webp"
+                                        alt class="img-fluid">
+                                </div>
+                                <div class="col-md-8">
+                                    <div class="testimonial-content text-start">
+                                        <p class=" mb-3">
+                                            “Maintaining efficient traffic
+                                            monitoring at MAWA Highway is
+                                            crucial, and Acote Group has been
+                                            instrumental in achieving this goal.
+                                            Their expertise in AI model
+                                            development for vehicle detection
+                                            using computer vision has greatly
+                                            enhanced our ability to manage and
+                                            analyze traffic flow. Their
+                                            innovative approach and commitment
+                                            to excellence have exceeded our
+                                            expectations, making them a valuable
+                                            partner for Korean Expressway
+                                            Corporation (KEC).”
+                                        </p>
+                                        <h6 class="mb-0 fw-bold">Park, Jin
+                                            Woo</h6>
+                                        <small class="text-muted">General
+                                            Manager, Korean Expressway
+                                            Corporation</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Testimonials end-->
+
+            <!-- Events start-->
+            <section class="py-5 bg-white" id="events">
+                <div class="container">
+                    <div class="row align-items-center mb-4">
+                        <div class="col-lg-6 text-start">
+                            <h6 class="mb-1 top">media</h6>
+                            <h2 class="mb-0 top-title">Our Events</h2>
+                        </div>
+                        <div class="col-lg-6 text-end">
+                            <a href="#" class="btn btn-custom2">View all</a>
+                        </div>
+                    </div>
+                    <div class="row g-4">
+                        <!-- Event Card -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="event-card">
+                                <div class="event-img">
+                                    <img src="assets/img/event-20.jpg"
+                                        alt="Event 1">
+                                    <div class="event-overlay">
+                                        <p>Our in-house Innovation Challenge
+                                            2025 brought together brilliant
+                                            minds from across the team, where
+                                            members presented their business
+                                            ideas with creativity, passion, and
+                                            vision. From bold strategies to
+                                            practical solutions, every pitch
+                                            reflected the talent and potential
+                                            within our organization.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="event-content">
+
+                                <h5 class="event-title Date">25th August, 2025
+                                    <br><span class="fw-bold">Acote Innovation
+                                        Challenge 2025</span></h5>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="event-card">
+                                <div class="event-img">
+                                    <img src="assets/img/event-21.jpg"
+                                        alt="Event 1">
+                                    <div class="event-overlay">
+                                        <p>Our in-house Innovation Challenge
+                                            2025 brought together brilliant
+                                            minds from across the team, where
+                                            members presented their business
+                                            ideas with creativity, passion, and
+                                            vision. From bold strategies to
+                                            practical solutions, every pitch
+                                            reflected the talent and potential
+                                            within our organization.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="event-content">
+
+                                <h5 class="event-title Date">25th August, 2025
+                                    <br><span class="fw-bold">Acote Innovation
+                                        Challenge 2025</span></h5>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="event-card">
+                                <div class="event-img">
+                                    <img src="assets/img/event-20.jpg"
+                                        alt="Event 1">
+                                    <div class="event-overlay">
+                                        <p>Our in-house Innovation Challenge
+                                            2025 brought together brilliant
+                                            minds from across the team, where
+                                            members presented their business
+                                            ideas with creativity, passion, and
+                                            vision. From bold strategies to
+                                            practical solutions, every pitch
+                                            reflected the talent and potential
+                                            within our organization.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="event-content">
+
+                                <h5 class="event-title Date">25th August, 2025
+                                    <br><span class="fw-bold">Acote Innovation
+                                        Challenge 2025</span></h5>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="event-card">
+                                <div class="event-img">
+                                    <img src="assets/img/event-22.jpg"
+                                        alt="Event 1">
+                                    <div class="event-overlay">
+                                        <p>Our in-house Innovation Challenge
+                                            2025 brought together brilliant
+                                            minds from across the team, where
+                                            members presented their business
+                                            ideas with creativity, passion, and
+                                            vision. From bold strategies to
+                                            practical solutions, every pitch
+                                            reflected the talent and potential
+                                            within our organization.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="event-content">
+
+                                <h5 class="event-title Date">25th August, 2025
+                                    <br><span class="fw-bold">Acote Innovation
+                                        Challenge 2025</span></h5>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="event-card">
+                                <div class="event-img">
+                                    <img src="assets/img/event-23.jpg"
+                                        alt="Event 1">
+                                    <div class="event-overlay">
+                                        <p>Our in-house Innovation Challenge
+                                            2025 brought together brilliant
+                                            minds from across the team, where
+                                            members presented their business
+                                            ideas with creativity, passion, and
+                                            vision. From bold strategies to
+                                            practical solutions, every pitch
+                                            reflected the talent and potential
+                                            within our organization.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="event-content">
+
+                                <h5 class="event-title Date">25th August, 2025
+                                    <br><span class="fw-bold">Acote Innovation
+                                        Challenge 2025</span></h5>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="event-card">
+                                <div class="event-img">
+                                    <img src="assets/img/event-24.jpg"
+                                        alt="Event 1">
+                                    <div class="event-overlay">
+                                        <p>Our in-house Innovation Challenge
+                                            2025 brought together brilliant
+                                            minds from across the team, where
+                                            members presented their business
+                                            ideas with creativity, passion, and
+                                            vision. From bold strategies to
+                                            practical solutions, every pitch
+                                            reflected the talent and potential
+                                            within our organization.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="event-content">
+
+                                <h5 class="event-title Date">25th August, 2025
+                                    <br><span class="fw-bold">Acote Innovation
+                                        Challenge 2025</span></h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Events end-->
+            <!-- Work With Us -->
+            <section class="py-5 bg-light work-bg" id="work-with-us">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-lg-6 mb-4 mb-lg-0 text-white">
+                            <h2 class>Work With Us</h2>
+                            <h5>
+                                Join us to accelerate <br>
+                                technology adoption together!
+                            </h5>
+                            <a href="#"
+                                class="btn btn-custom3 mt-3">Submit
+                                Request</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="text-white pt-5 pb-4" id="footer">
+                <div class="container">
+                    <div class="row">
+                        <!-- Company Details -->
+                        <div class="col-md-3 mb-3 text-center text-md-start">
+                            <img src="assets/img/acote-logo.png"
+                                alt="Acote Group Logo"
+                                class="img-fluid" width="150">
+                            <p class="mt-3 detail">Welcome to Acote- your
+                                partner in innovation. We deliver smart AI and
+                                Big Data solutions, secure software and web
+                                development, reliable cybersecurity, dependable
+                                BPO services, and creative digital strategies.
+                                We’re here to power your digital transformation
+                                and business growth from design to
+                                deployment..</p>
+                        </div>
+
+                        <!-- Quick Links -->
+                        <div class="col-md-3 mb-3">
+                            <h5 class="fw-bold"><i
+                                    class="bi bi-link-45deg me-2"></i>Quick
+                                Links</h5>
+                            <ul class="list-unstyled">
+                                <li><a href="#"
+                                        class="text-white text-decoration-none"><i
+                                            class="bi bi-chevron-right me-2"></i>AI/ML
+                                        Solution</a></li>
+                                <li><a href="#"
+                                        class="text-white text-decoration-none"><i
+                                            class="bi bi-chevron-right me-2"></i>Software
+                                        Development</a></li>
+                                <li><a href="#"
+                                        class="text-white text-decoration-none"><i
+                                            class="bi bi-chevron-right me-2"></i>BPO</a></li>
+                                <li><a href="#"
+                                        class="text-white text-decoration-none"><i
+                                            class="bi bi-chevron-right me-2"></i>Digital
+                                        Marketing</a></li>
+                            </ul>
+                        </div>
+
+                        <!-- Resources -->
+                        <div class="col-md-3 mb-3">
+                            <h5 class="fw-bold"><i
+                                    class="bi bi-file-earmark-person-fill me-2"></i>Resources</h5>
+                            <ul class="list-unstyled">
+                                <li><a href="#"
+                                        class="text-white text-decoration-none"><i
+                                            class="bi bi-chevron-right me-2"></i>About</a></li>
+                                <li><a href="#"
+                                        class="text-white text-decoration-none"><i
+                                            class="bi bi-chevron-right me-2"></i>Products</a></li>
+                                <li><a href="#"
+                                        class="text-white text-decoration-none"><i
+                                            class="bi bi-chevron-right me-2"></i>Careers</a></li>
+                                <li><a href="#"
+                                        class="text-white text-decoration-none"><i
+                                            class="bi bi-chevron-right me-2"></i>Events</a></li>
+                            </ul>
+                        </div>
+                        <!-- Company Info -->
+                        <div class="col-md-3 mb-3">
+                            <h5 class="fw-bold"><i
+                                    class="bi bi-share me-2"></i>Follow Us</h5>
+                            <p><i class="bi bi-geo-alt me-2"></i>DTX Business
+                                Center, 6th Floor, Pragati Sarani Road, Dhaka
+                                1229</p>
+                            <p><i class="bi bi-telephone me-2"></i>+880 1758
+                                388865</p>
+                            <p><i
+                                    class="bi bi-envelope me-2"></i>info@acotegroup.com</p>
+                        </div>
+                    </div>
+
+                    <!-- Bottom Bar -->
+                    <div class="text-center pt-3 border-top border-secondary">
+                        <small>© 2025 <span>Acote Group</span> Clone | All
+                            Rights Reserved.</small>
+                        <br>
+                        <a href="#"
+                            class="text-white text-decoration-underline me-3">Privacy
+                            Policy</a>
+                        <a href="#"
+                            class="text-white text-decoration-underline">Terms &
+                            Conditions</a>
+                    </div>
+                </div>
+            </footer>
+
+            <!-- Footer end -->
+            <!-- Bootstrap JS and dependencies -->
+            <script
+                src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+            <script src="js/main.js"></script>
+            <!-- jQuery (required) -->
+            <script src="assets/jQuery/jquery.min.js"></script>
+
+            <!-- Owl Carousel JS -->
+            <script
+                src="assets/OwlCarousel2-2.3.4/dist/owl.carousel.min.js"></script>
+
+            <script>
+                $(document).ready(function(){
+                    $(".owl-carousel").owlCarousel({
+                    loop: true,
+                    margin: 30,
+                    nav: false,
+                    dots: true,
+                    autoplay: true,
+                    autoplayTimeout: 5000,
+                    items: 1 
+                    });
+                });
+            </script>
+
+        </body>
+    </html>
